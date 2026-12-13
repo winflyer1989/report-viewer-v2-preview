@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no,url=no">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src blob: data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Management Analytics · V2 Preview</title><link rel="stylesheet" href="style.css"><script defer src="viewer.js"></script></head>
+<body><main><header><div class="brand">MAMU.</div><div class="eyebrow">MANAGEMENT ANALYTICS<span lang="ru">Управленческая аналитика</span></div></header>
+<form id="unlock"><h1>Dashboard V2 preview<span lang="ru">Предпросмотр панели V2</span></h1>
+<label for="password">Report password<span lang="ru">Пароль отчётов</span></label>
+<input type="password" id="password" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+<button>Unlock<span lang="ru">Открыть</span></button><div id="message" role="status"></div></form>
+<div id="dashboard" hidden>
+<nav id="modes" aria-label="Report modes / Режимы"></nav>
+<div class="tools"><label>Report date<span lang="ru">Дата отчёта</span><select id="dates"></select></label>
+<button id="archive" type="button" aria-expanded="false">Archive<span lang="ru">Архив</span></button>
+<button id="export" type="button">Export PNG<span lang="ru">Скачать PNG</span></button>
+<button id="lock" type="button">Lock<span lang="ru">Закрыть</span></button></div>
+<div id="archive-panel" hidden></div>
+<label class="baseline">Comparison baseline<span lang="ru">База сравнения</span><select id="baseline"></select></label>
+<div id="body"></div></div></main></body></html>
